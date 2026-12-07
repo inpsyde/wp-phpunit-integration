@@ -15,7 +15,7 @@
         "php": ">=8.2",
         "ext-pdo": "*",
         "ext-pdo_sqlite": "*",
-        "johnpbloch/wp-cli-phar": "^2.12",
+        "johnpbloch/wp-cli-phar": "^2.12 || ^3.0",
         "psr/container": "^2.0",
         "symfony/filesystem": ">=7.4",
         "symfony/finder": ">=7.4",
